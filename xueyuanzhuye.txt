@@ -236,7 +236,12 @@
                     <ol reversed="" class=" list-paddingleft-2" style="margin-left:29px;text-indent:0px;font-size: 18px;font-family: 宋体, times;">
                         <li>
                             <p>
-                                2026.12, ACM Multimedia 2026 Outstanding Paper Award。
+                                2026.12, 入选第三批天津市博士后创新岗位。
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                2026.11, ACM Multimedia 2026 Outstanding Paper Award。
                             </p>
                         </li>
                         <li>
